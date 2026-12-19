@@ -1,0 +1,118 @@
+.tours-book {
+    padding: 1.15rem;
+    border-radius: 1rem;
+    background: var(--color-card);
+    border: 1px solid rgba(var(--color-secondary-rgb), 0.22);
+}
+
+.tours-book__title {
+    margin: 0 0 0.35rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.tours-book__hint {
+    margin: 0 0 1rem;
+    font-size: 0.88rem;
+    color: var(--places-text-muted);
+}
+
+.tours-book__price {
+    margin: 0 0 1rem;
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.tours-book .form-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.tours-empty {
+    padding: 2.5rem 1rem 3rem;
+    text-align: center;
+    color: var(--places-text-muted);
+}
+
+.tours-itinerary {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.tours-itinerary__item {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: start;
+    padding: 0.85rem 0.9rem;
+    border-radius: 0.9rem;
+    background: var(--color-card);
+    border: 1px solid rgba(var(--color-secondary-rgb), 0.18);
+}
+
+.tours-itinerary__day {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2rem;
+    padding: 0.2rem 0.45rem;
+    border-radius: 999px;
+    background: rgba(var(--color-secondary-rgb), 0.12);
+    color: var(--color-primary);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+.tours-itinerary__place {
+    display: block;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.tours-itinerary__place:hover {
+    color: var(--color-secondary);
+}
+
+.tours-itinerary__meta {
+    margin: 0.2rem 0 0;
+    font-size: 0.82rem;
+    color: var(--places-text-muted);
+}
+
+.tours-route {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.tours-route__link {
+    display: block;
+    padding: 0.65rem 0.75rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(var(--color-secondary-rgb), 0.18);
+    color: var(--color-primary);
+    font-weight: 650;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.tours-route__link:hover {
+    border-color: rgba(var(--color-secondary-rgb), 0.45);
+    color: var(--color-secondary);
+}
+
+@media (max-width: 360px) {
+    .tours-book {
+        padding: 1rem;
+    }
+}
